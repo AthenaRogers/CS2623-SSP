@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP09\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SSP09\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SSP08\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\SSP08_03_1\\index.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SSP08\\SSP08_03_1\\index.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\SSP08_16_1\\index.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SSP08\\SSP08_16_1\\index.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP09\\SSP09_17_1\\index.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SSP09\\SSP09_17_1\\index.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\COPILOT_NOTES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:COPILOT_NOTES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "COPILOT_NOTES.md",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\COPILOT_NOTES.md",
+              "RelativeDocumentMoniker": "COPILOT_NOTES.md",
+              "ToolTip": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\COPILOT_NOTES.md",
+              "RelativeToolTip": "COPILOT_NOTES.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-15T22:35:24.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\SSP08_16_1\\index.php",
+              "RelativeDocumentMoniker": "SSP08\\SSP08_16_1\\index.php",
+              "ToolTip": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\SSP08_16_1\\index.php",
+              "RelativeToolTip": "SSP08\\SSP08_16_1\\index.php",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwKIAAAAQAAAAAAAAAA==",
+              "Icon": "89320d42-7831-4f47-839a-c227d3a60919.000001|",
+              "WhenOpened": "2026-11-15T22:32:35.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\SSP08_03_1\\index.php",
+              "RelativeDocumentMoniker": "SSP08\\SSP08_03_1\\index.php",
+              "ToolTip": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\SSP08_03_1\\index.php",
+              "RelativeToolTip": "SSP08\\SSP08_03_1\\index.php",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "89320d42-7831-4f47-839a-c227d3a60919.000001|",
+              "WhenOpened": "2026-11-15T22:31:41.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\index.html",
+              "RelativeDocumentMoniker": "SSP08\\index.html",
+              "ToolTip": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP08\\index.html",
+              "RelativeToolTip": "SSP08\\index.html",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-11-15T22:31:24.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP09\\SSP09_17_1\\index.php",
+              "RelativeDocumentMoniker": "SSP09\\SSP09_17_1\\index.php",
+              "ToolTip": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP09\\SSP09_17_1\\index.php",
+              "RelativeToolTip": "SSP09\\SSP09_17_1\\index.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIBAAAiAAAAAAAAAA==",
+              "Icon": "89320d42-7831-4f47-839a-c227d3a60919.000001|",
+              "WhenOpened": "2026-10-25T16:58:47.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP09\\index.html",
+              "RelativeDocumentMoniker": "SSP09\\index.html",
+              "ToolTip": "C:\\xampp\\htdocs\\CS2623-SSP\\Week 5\\SSP09\\index.html",
+              "RelativeToolTip": "SSP09\\index.html",
+              "ViewState": "AgIAACAAAAAAAAAAAAAnwEgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-25T16:58:26.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
