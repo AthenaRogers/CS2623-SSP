@@ -1,0 +1,2 @@
+This is a sample file for the PHP error handling exercise.
+The file is used to demonstrate safe file reading and cleanup.
